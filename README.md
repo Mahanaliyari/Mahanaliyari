@@ -1,6 +1,6 @@
 Hello there 👋
 
-# I'm Mahan 🚀
+# I'm Mahan
 
 `CS with AI Student | Python | Java | TypeScript | React | FastAPI`
 
